@@ -5,4 +5,4 @@ install the environment (From the plugin directory)
 `bash bin/install-wp-tests.sh izenbridge2_test root 'mysqlpassword' localhost latest`
 ***
 run the tests (From the plugin directory)
-phpunit
+`phpunit`
